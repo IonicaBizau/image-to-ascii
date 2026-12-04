@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Converts the provided image in ASCII art.
 
 #### Params
-
 - **String|Buffer** `source`: The path/url to the image or a Buffer object.
 - **Object|String** `options`: The path to the image or an object containing the following fields:
 
